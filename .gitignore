@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# secrets: JWT secret, SMTP password, API keys
+.env
+.env.*
+!.env.example
+
+# SQLite database (it holds user accounts and all work data)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

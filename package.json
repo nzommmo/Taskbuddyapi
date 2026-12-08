@@ -1,0 +1,36 @@
+{
+  "name": "taskbuddyapi",
+  "version": "1.0.0",
+  "description": "Taskbuddy backend API",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nzommmo/Taskbuddyapi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/nzommmo/Taskbuddyapi/issues"
+  },
+  "homepage": "https://github.com/nzommmo/Taskbuddyapi#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "google-auth-library": "^11.3.4",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^10.6.4"
+  },
+  "allowScripts": {
+    "better-sqlite3@13.0.3": true
+  }
+}
